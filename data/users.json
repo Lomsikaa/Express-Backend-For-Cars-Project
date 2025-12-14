@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1750389612865",
+    "username": "gogi123",
+    "email": "gugunashvili@gmail.com",
+    "password": "$2a$10$hSRJ8hzjW3UIiuwAn.eQGe48xdXa6.Vk.Twy5nOMb1hGmJXl3w3sS",
+    "createdAt": "2025-06-20T03:20:12.866Z"
+  },
+  {
+    "id": "1750390880189",
+    "username": "Giorgi12",
+    "email": "saginashvili2@gmail.com",
+    "password": "$2a$10$.4wRPUclG6n8JLND/JG/IOQ/8Q1jFYD80dTvF.owvC0s3Km8MvJES",
+    "createdAt": "2025-06-20T03:41:20.189Z"
+  },
+  {
+    "id": "1750394520297",
+    "username": "Giorgi123",
+    "email": "lomsika@localdominator.co",
+    "password": "$2a$10$b8yVvmzR8Wxm8diA5O8aOuKXHqkyr0IOv/5ZHchdIctRalbvOGBfS",
+    "createdAt": "2025-06-20T04:42:00.297Z"
+  },
+  {
+    "id": "1750659564867",
+    "username": "Giorgi1234",
+    "email": "ggrdzelidze@cu.edu.ge",
+    "password": "$2a$10$/0A05xawo6yLPmc/1JrjleRn8LBS7UENgJV9UQvnxi/0TXMWUBt9.",
+    "createdAt": "2025-06-23T06:19:24.867Z"
+  },
+  {
+    "id": "1750661863722",
+    "username": "Rati1234cd",
+    "email": "ratighj@cu.edu.ge",
+    "password": "$2a$10$dS.SzRsuPcrhY4IaHdVyU.iSgz5rYeflcQx7SF9.YToeAt0psf.RG",
+    "createdAt": "2025-06-23T06:57:43.722Z"
+  },
+  {
+    "id": "1751141210058",
+    "username": "lomsika",
+    "email": "test@gmail.com",
+    "password": "$2a$10$nMmx7TpULpDcaHA9s4iNiumEvMcG8XbPDoaYeGd5wem6bB2exsRqe",
+    "createdAt": "2025-06-28T20:06:50.058Z"
+  },
+  {
+    "id": "1751145362041",
+    "username": "luka",
+    "email": "test1@gmail.com",
+    "password": "$2a$10$yF4FIbykpIC/DlbOjqHbz.faN6FK9rTXQy3v0MMos7Lmrtpf1s9RO",
+    "createdAt": "2025-06-28T21:16:02.041Z"
+  }
+]

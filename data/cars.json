@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1750390711183",
+    "brand": "bmw",
+    "model": "m5",
+    "year": 2015,
+    "price": 1000,
+    "imageUrl": "https://mediapool.bmwgroup.com/cache/P9/202406/P90557399/P90557399-the-all-new-bmw-m5-06-2024-2250px.jpg",
+    "description": "1234",
+    "createdBy": "1750389612865",
+    "createdAt": "2025-06-20T03:38:31.183Z"
+  },
+  {
+    "id": "1750394706074",
+    "brand": "bmw",
+    "model": "m5",
+    "year": 2015,
+    "price": 2000,
+    "imageUrl": "https://mediapool.bmwgroup.com/cache/P9/202406/P90557399/P90557399-the-all-new-bmw-m5-06-2024-2250px.jpg",
+    "description": "test",
+    "createdBy": "1750394520297",
+    "createdAt": "2025-06-20T04:45:06.074Z"
+  },
+  {
+    "id": "1751145401148",
+    "brand": "BMW",
+    "model": "F80",
+    "year": 2020,
+    "price": 60000,
+    "imageUrl": "https://westcoasteuros.com/cdn/shop/collections/DSC08768.png?v=1703379158",
+    "description": "fast",
+    "createdBy": "1751145362041",
+    "createdAt": "2025-06-28T21:16:41.148Z"
+  }
+]
